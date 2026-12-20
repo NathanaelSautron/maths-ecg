@@ -7,3 +7,6 @@ src/generated/
 .DS_Store
 test-results/
 *.tsbuildinfo
+
+# Répertoires d'annales Major Prépa : contenu d'un tiers, jamais commité (dépôt public)
+source/annales/repertoires/
