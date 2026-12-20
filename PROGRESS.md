@@ -14,7 +14,7 @@ Dernière mise à jour : 20 décembre 2026, fin de la phase 1.
 ## Chapitres (1 rédigé sur 25)
 | Chapitre | Niveau | Rédigé | Vérifié (verificateur-maths) | Code exécuté | Notes |
 |---|---|---|---|---|---|
-| va-discretes (ch. 11) | A | ✅ | ✅ 55/56 au 1er passage, l'écart (q-transfert) et 11 remarques corrigés | ✅ CPython + Pyodide | pilote ; tome 1 absent → pas de page de manuel |
+| va-discretes (ch. 11) | A | ✅ | ✅ 55/56 au 1er passage ; corrections contre-vérifiées (12/12), 3 remarques résiduelles corrigées | ✅ CPython + Pyodide | pilote ; tome 1 absent → pas de page de manuel |
 | 24 autres | | — | — | — | voir `content/carte.yaml` |
 
 ## Ce qui marche (exécuté le 20/12/2026)

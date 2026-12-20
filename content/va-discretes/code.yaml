@@ -56,8 +56,8 @@ code:
           loi[k + 1] = loi[k] * (n - k) * p / ((k + 1) * (1 - p))
 
       # 1. VaR à 99 % : plus petit k tel que P(N <= k) >= 0.99
-      cumul, var99 = 0, None
-      # À COMPLÉTER
+      var99 = None
+      # À COMPLÉTER (boucle while sur les probabilités cumulées)
 
       # 2. Simulation
       N = None  # À COMPLÉTER : 100 000 réalisations de B(n, p)
@@ -82,12 +82,11 @@ code:
       for k in range(n):
           loi[k + 1] = loi[k] * (n - k) * p / ((k + 1) * (1 - p))
 
-      cumul, var99 = 0, None
-      for k in range(n + 1):
+      k, cumul = 0, loi[0]
+      while cumul < 0.99:
+          k = k + 1
           cumul = cumul + loi[k]
-          if cumul >= 0.99:
-              var99 = k
-              break
+      var99 = k
 
       N = rd.binomial(n, p, 100000)
 

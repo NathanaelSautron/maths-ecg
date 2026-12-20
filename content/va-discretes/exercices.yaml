@@ -110,7 +110,7 @@ exercices:
     indices:
       - "Pour la question 1, réduis au même dénominateur le membre de droite."
       - "Somme partielle télescopique : $\\sum_{k=1}^{n} (a_k - a_{k+1}) = a_1 - a_{n+1}$ avec $a_k = \\frac{1}{k(k+1)}$."
-      - "$k\\,P(X=k) = \\frac{4}{(k+1)(k+2)} = 4\\left(\\frac{1}{k+1} - \\frac{1}{k+2}\\right)$. Pour la variance, compare $k^2 P(X=k)$ à $\\frac{4}{k}$."
+      - "$k\\,P(X=k) = \\frac{4}{(k+1)(k+2)} = 4\\left(\\frac{1}{k+1} - \\frac{1}{k+2}\\right)$. Pour la variance, minore $k^2 P(X=k)$ par $\\frac{2}{3k}$, puis les sommes partielles."
     correction: |
       **1.** Pour $k \in \N^*$ :
       $$\frac{1}{k(k+1)} - \frac{1}{(k+1)(k+2)} = \frac{(k+2) - k}{k(k+1)(k+2)} = \frac{2}{k(k+1)(k+2)} = 2u_k.$$
@@ -177,13 +177,14 @@ exercices:
 
       **4.**
       ```python
+      import numpy as np
       import numpy.random as rd
 
       def frequence_pair(lam, N):
           x = rd.poisson(lam, N)
           compteur = 0
           for v in x:
-              if v // 2 * 2 == v:
+              if np.floor(v / 2) * 2 == v:
                   compteur = compteur + 1
           return compteur / N
       ```
@@ -231,7 +232,7 @@ exercices:
 
       **4.** Les rôles de « gagnant » et « perdant » sont symétriques : chaque ordre est perdant avec probabilité $1 - p \in \left]0,1\right[$, indépendamment. Le même calcul, avec $1-p$ à la place de $p$, donne $L \hookrightarrow \mathcal{P}\big(\lambda(1-p)\big)$.
 
-      *Remarque, hors programme de 1re année (l'indépendance de deux variables discrètes est vue en 2e année)* : $K$ et $L$ sont même indépendantes. C'est la propriété d'**amincissement** de la loi de Poisson, qui sert à modéliser les sinistres d'un assureur par type de risque.
+      *Remarque, complément 2e année (indépendance de deux variables discrètes)* : $K$ et $L$ sont même indépendantes. C'est la propriété d'**amincissement** de la loi de Poisson, qui sert à modéliser les sinistres d'un assureur par type de risque.
     bareme:
       - { critere: "Q1 : les deux cas, y compris $n < k$", points: 2 }
       - { critere: "Q2 : système complet cité et $P(N=n) > 0$ justifié", points: 3 }

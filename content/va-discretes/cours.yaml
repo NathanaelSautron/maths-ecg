@@ -266,7 +266,7 @@ methodes:
     si: "On me demande si $X$ (ou $g(X)$) **admet une espérance**, avec $X(\\Omega)$ infini."
     alors: |
       1. J'écris la série $\sum x\,P(X=x)$, ou $\sum g(x)\,P(X=x)$ par transfert.
-      2. Si ses termes sont positifs, j'étudie sa convergence : série géométrique ou ses dérivées, série exponentielle, série harmonique, ou calcul direct des sommes partielles. *Complément 2e année* : séries de Riemann et critères de comparaison.
+      2. Si ses termes sont positifs, j'étudie sa convergence : série géométrique ou ses dérivées, série exponentielle, série harmonique $\sum \frac1k$ (elle diverge : $\sum_{k=n+1}^{2n} \frac1k \geqslant n \times \frac{1}{2n} = \frac12$, donc $H_{2^m} \geqslant 1 + \frac m2$, et la suite croissante $(H_n)$ tend vers $+\infty$), ou calcul direct des sommes partielles. *Complément 2e année* : séries de Riemann et critères de comparaison.
       3. Sinon, j'étudie la série des valeurs absolues.
       4. Je conclus en une phrase : « la série converge absolument, donc $X$ admet une espérance et … ».
   - id: m-variance
