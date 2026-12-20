@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-single/
+public/pyodide/
+src/generated/
+*.log
+.DS_Store
+test-results/
+*.tsbuildinfo

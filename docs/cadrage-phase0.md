@@ -12,7 +12,7 @@ Rédigé le 20 décembre 2026. Rien n'est codé : ce document attend ton accord.
 | `source/manuel-2.pdf` | Ellipses, *Maths appliquées – Informatique, ECG 2e année*, 4e éd. 2022, 806 p. | Oui, texte ; formules mal extraites (ℝ, ℳ, fractions perdus) | Ordre, méthodes, niveau pour la 2e année |
 | `source/manuel-1.pdf` | **Absent** (tome 1 de 1re année de la même collection) | — | Pas de numéros de page pour la 1re année |
 | `source/complements-approfondies.pdf` | Ellipses, *Method' maths approfondies ECG 1 et 2*, version allégée, 502 p. | **Scan sans texte** : lecture page par page en image | Source du ch. 25 (compléments hors programme) uniquement |
-| `source/annales/` | **Vide** | — | Tous les sujets seront marqués « type concours » |
+| `source/annales/repertoires/` | Répertoires Major Prépa (tableurs) : thèmes, difficulté et liens des annales appliquées et approfondies | Oui | Fréquence des thèmes ; liens vers de vraies annales. Aucun sujet PDF : nos sujets restent « type concours » |
 
 Pages du manuel 2 : **page du PDF = page imprimée + 7**, vérifié en 5 points (p. 13, 23, 113, 443, 673). Les renvois du site donneront la page imprimée.
 
@@ -64,15 +64,15 @@ Ordre = ordre d'étude (prérequis respectés). « M2 p. » = page imprimée du 
 | 14 | Diagonalisation | A | 12 | partiel | M2 ch. 4 p. 107 | 4 | Puissances d'une matrice ; idée de l'ACP | — |
 | 15 | Équations et systèmes différentiels | B | 6, 14 | **nouveau** | tome 1 ; M2 ch. 5 p. 155 | 3 | Capitalisation continue, retour à la moyenne d'un taux | — |
 | 16 | Statistiques univariées et bivariées, régression | B | 13 | partiel | tome 1 ; M2 ch. 10 p. 283 | 2,5 | Bêta d'une action | — |
-| 17 | Graphes | C | 5 | **nouveau** | tome 1 | 1 | Réseau d'expositions interbancaires | — |
+| 17 | Graphes | **B** | 5 | **nouveau** | tome 1 | 2 | Réseau d'expositions interbancaires | — |
 | 18 | Chaînes de Markov | A | 14, 17, 11 | **nouveau** | M2 ch. 16 p. 475 ; ch. 23 p. 751 | 3 | Migration de notation de crédit | — |
 | 19 | Python : bases, numpy, simulation, pandas | A | — (en continu) | partiel | tome 1 ; M2 ch. 22 p. 701 | 3,5 | Simulation de trajectoires | — |
 | 20 | Variables à densité, lois usuelles, transferts | A | 9, 11 | partiel | M2 ch. 17-18 p. 499-596 | 5 | Loi log-normale du prix ; queues épaisses | — |
 | 21 | Convergences et approximations, théorème limite central | A | 13, 20 | partiel | M2 ch. 19 p. 597 | 4 | Monte-Carlo, VaR | **P3 Monte-Carlo** (avec 19, 22) |
 | 22 | Estimation ponctuelle et par intervalle de confiance | A | 21 | partiel | M2 ch. 20 p. 627 ; ch. 23 p. 751 | 4 | Intervalle de confiance sur un rendement moyen | **P4 Black-Scholes** (avec P2, P3) |
-| 23 | SQL | C | — | vu | M2 ch. 21 p. 665 | 1,5 | Base de transactions, jointure clients-ordres | — |
+| 23 | SQL | C | — | vu | M2 ch. 21 p. 665 | 1 | Base de transactions, jointure clients-ordres | — |
 | 24 | Fonctions de deux variables et optimisation | A | 8, 14 | **nouveau** | M2 ch. 15 p. 433 | 5 | Allocation entre deux actifs | **P5 Produit structuré** (avec P1, P4) |
-| 25 | Compléments **« Hors programme ECG »** : produit scalaire, projection orthogonale (moindres carrés), matrices symétriques en base orthonormée et ACP, Lagrange en 2 ou 3 variables, portefeuille de Markowitz | — | 14, 16, 24 | **nouveau** | Method' ch. 8 p. 157-171 ; ch. 16 p. 359-374 (contrainte linéaire p. 374) | 3,5 | ACP des taux, frontière efficiente | **P6 Couverture et risque** (avec P4, 21, 22) |
+| 25 | Compléments **« Hors programme ECG »** : produit scalaire, projection orthogonale (moindres carrés), matrices symétriques en base orthonormée et ACP, Lagrange en 2 ou 3 variables, portefeuille de Markowitz | — | 14, 16, 24 | **nouveau** | Method' ch. 8 p. 157-171 ; ch. 16 p. 359-374 (contrainte linéaire p. 374) | 3 | ACP des taux, frontière efficiente | **P6 Couverture et risque** (avec P4, 21, 22) |
 | | **Total des chapitres** | | | | | **73** | | |
 
 Ces heures sont mes estimations : le programme et le manuel n'en donnent aucune.
@@ -136,3 +136,12 @@ Configuration Claude Code : comme demandé (CLAUDE.md, PROGRESS.md, quatre skill
 5. **Python hors ligne** : acceptes-tu que Python demande internet dans le fichier HTML unique ?
 6. **Hébergement** : GitHub Pages (compte payant ou dépôt public séparé) ou seulement le fichier HTML unique ?
 7. **Annales** : en as-tu ? Sinon tous les sujets restent « type concours ».
+
+## 9. Décisions du 20 décembre 2026
+
+- **Option** : maths appliquées (programme officiel) + compléments approfondies étiquetés « Hors programme ECG ».
+- **Annales** : pas de PDF de sujet. Les répertoires Major Prépa servent à pondérer les thèmes et à donner des liens vers de vraies annales, cités « d'après le répertoire Major Prépa ». Les sujets écrits par nous restent « type concours ».
+- **Fréquence mesurée** sur 44 exercices ou parties des sujets ECG appliquées 2023-2025 (mots-clés, comptage approximatif) : Python 21, suites 13, densités 13, discrètes et couples 12, **graphes 12**, diagonalisation 12, espaces vectoriels 11, équations différentielles 10, convergences 8, Markov 7, séries 7, DL 7, intégrales généralisées 5, SQL 4. Conséquence : **graphes de C à B** (2 h, pris sur SQL et sur les compléments).
+- **Interface** : reprise de l'identité visuelle de `finance-prep` (hub éditorial, serif Libre Baskerville, Plus Jakarta Sans, JetBrains Mono, cartes, barre latérale, mode clair/sombre). **`finance-prep` n'est jamais modifié** : le clone de référence est en lecture seule, hors du dépôt. Les effets « casino », le curseur pixel-art et les étincelles ne sont pas repris, conformément à « pas de gamification ».
+- **Hébergement** : GitHub Pages par GitHub Actions, plus le fichier HTML unique.
+- **Choix par défaut** (non contredits) : pas de tome 1 ; pilote = variables aléatoires discrètes ; départ le 21 décembre à 10 h par semaine ; barème à cocher ; Python en ligne dans le fichier unique.
